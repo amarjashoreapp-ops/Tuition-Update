@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Tuition Update - PRD & Prototype",
+  "description": "A comprehensive product requirement document and interactive prototype for the Tuition Update mobile application tailored for the Bangladeshi market.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
